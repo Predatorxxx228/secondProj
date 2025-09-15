@@ -1,0 +1,14 @@
+body{
+    margin: auto 0;
+    background-color: aliceblue;
+}
+
+.nameAuth{
+    font-size: 30px;
+    color: darkorchid;
+}
+
+.nameWork{
+    font-size: 20px;
+    font-weight: 500;
+}
